@@ -8,7 +8,7 @@
   - [x] Folders, `.gitignore`, README and this file (2026-12-22)
   - [x] Preflight: 16 GB RAM, X: 1.6 TB free, C: 60 GB free, VirtualBox 7.2.22, WIN11-USER01 exists (4 GB, 4 CPUs, NAT)
   - [ ] Windows Server 2025 evaluation ISO in `X:\isos\`
-  - [ ] GitHub repo created and pushed (ask first)
+  - [x] GitHub repo created and pushed (public, 2026-12-22)
 - [ ] **Phase 2: Domain controller** (DC01, AD DS, DNS, DHCP on `labnet`)
 - [ ] **Phase 3: Join and organize** (WIN11-USER01 joined, OUs, users, groups, Group Policy)
 - [ ] **Phase 4: PowerShell admin scripts** (onboarding, offboarding, reset/unlock, Pester tests)
